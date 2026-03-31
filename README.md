@@ -54,7 +54,7 @@ pip install -r requirements.txt
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/Aragog540/DeHazer-CED-
+   git clone https://github.com/Kushagra901/DeHazer-CED-
    cd dehazerfi
 
 ## Prepare the dataset:
